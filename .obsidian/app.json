@@ -2,6 +2,7 @@
   "attachmentFolderPath": "图片",
   "readableLineLength": true,
   "pdfExportSettings": {
+    "includeName": true,
     "pageSize": "Letter",
     "landscape": false,
     "margin": "0",
