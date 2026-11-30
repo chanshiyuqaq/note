@@ -13,12 +13,47 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "考研备考/22408/思政/思政思维导图大纲.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "思政思维导图大纲"
+            }
+          },
+          {
+            "id": "a5e0406f2cf1f868",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "考研备考/22408/思政/做题总结.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "做题总结"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "a8a3e85c6a0725d2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "80e574d0994f25b1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "考研备考/22408/思政/思政思维导图大纲.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "思政思维导图大纲"
             }
           }
         ]
@@ -202,8 +237,10 @@
       "custom-sort:Toggle custom sorting": false
     }
   },
-  "active": "89985cd847f96400",
+  "active": "a5e0406f2cf1f868",
   "lastOpenFiles": [
+    "考研备考/22408/思政/思政思维导图大纲.md",
+    "考研备考/22408/思政/做题总结.md",
     "考研备考/22408/微积分/数学模拟题分析/李三.md",
     "考研备考/22408/计组/CheckList.md",
     "考研备考/22408/计组/强化.md",
@@ -235,7 +272,6 @@
     "图片/Pasted image 20261126195119.png",
     "图片/Pasted image 20261126152951.png",
     "图片/Pasted image 20261126151237.png",
-    "考研备考/22408/思政/做题总结.md",
     "考研备考/22408/操作系统/考纲分析.md",
     "考研备考/22408/微积分/2轮 强化(拓展思路).md",
     "考研备考/22408/微积分/880分析.md",
