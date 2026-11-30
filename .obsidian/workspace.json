@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "89985cd847f96400",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "考研备考/22408/思政/思政思维导图大纲.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "思政思维导图大纲"
-            }
-          },
-          {
             "id": "a5e0406f2cf1f868",
             "type": "leaf",
             "state": {
@@ -35,8 +21,7 @@
               "title": "思政思维导图大纲"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
