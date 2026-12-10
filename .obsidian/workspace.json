@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "考研备考/22408/微积分/2轮 强化(拓展思路).md",
+                "file": "考研备考/22408/思政/分析题.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2轮 强化(拓展思路)"
+              "title": "分析题"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 263.2190246582031
+    "width": 263.2190246582031,
+    "collapsed": true
   },
   "right": {
     "id": "de9b4ea5be5a700a",
@@ -203,6 +204,7 @@
   },
   "active": "a5e0406f2cf1f868",
   "lastOpenFiles": [
+    "考研备考/22408/微积分/2轮 强化(拓展思路).md",
     "考研备考/22408/微积分/整理2.md",
     "考研备考/22408/微积分/整理1.md",
     "考研备考/22408/微积分/考前CheckList.md",
@@ -232,7 +234,6 @@
     "图片/夸克扫描王_Section III_001.jpg",
     "图片/夸克扫描王_考生姓名__001.jpg",
     "图片/夸克扫描王_and even when writte_001.jpg",
-    "考研备考/22408/英语/20篇范文整理.md",
     "图片/Pasted image 20261205220209.png",
     "图片/Pasted image 20261205213846.png",
     "图片/Pasted image 20261205213838.png",
