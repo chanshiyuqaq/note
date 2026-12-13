@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300.54044342041016,
-    "collapsed": true
+    "width": 300.54044342041016
   },
   "right": {
     "id": "de9b4ea5be5a700a",
@@ -202,7 +201,7 @@
       "custom-sort:Toggle custom sorting": false
     }
   },
-  "active": "a5e0406f2cf1f868",
+  "active": "ad0748158852b078",
   "lastOpenFiles": [
     "图片/Pasted image 20261212222932.png",
     "图片/Pasted image 20261212220130.png",
