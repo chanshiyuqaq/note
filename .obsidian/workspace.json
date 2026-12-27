@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "复试/复试.md",
+                "file": "教培.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "复试"
+              "title": "教培"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 336.67690658569336
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "de9b4ea5be5a700a",
@@ -203,8 +204,8 @@
   },
   "active": "dffc75efa5242f1b",
   "lastOpenFiles": [
-    "秋春招/C++.md",
     "复试/复试.md",
+    "秋春招/C++.md",
     "复试",
     "考研备考/22408/数据结构/捋一遍.md",
     "秋春招",
