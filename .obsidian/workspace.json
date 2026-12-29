@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "教培.md",
+                "file": "复试/复试.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "教培"
+              "title": "复试"
             }
           }
         ]
@@ -204,6 +207,9 @@
   },
   "active": "dffc75efa5242f1b",
   "lastOpenFiles": [
+    "图片/Pasted image 20261229104700.png",
+    "图片/Pasted image 20261229103318.png",
+    "教培.md",
     "复试/复试.md",
     "秋春招/C++.md",
     "复试",
@@ -231,8 +237,6 @@
     "图片/Pasted image 20261217152029.png",
     "考研备考/22408/数据结构/第一章.md",
     "考研备考/22408/数据结构/错题.md",
-    "考研备考/22408/数据结构/强化.md",
-    "考研备考/22408/计组/强化.md",
     "图片/Pasted image 20261217141619.png",
     "考研备考/22408/微积分/1.5 轮复习(巩固思路).pdf",
     "图片/Pasted image 20261214121349.png",
@@ -243,7 +247,6 @@
     "图片/Pasted image 20261212210030.png",
     "大三下/计算机体系结构/指令.pdf",
     "图片/Pasted image 20261211190313.png",
-    "图片/Pasted image 20261211184508.png",
     "考研备考/22408/线性代数/线性代数（整理版）.html",
     "大四上/生物信息学",
     "考研备考/22408/微积分/数学模拟题分析/未命名",
