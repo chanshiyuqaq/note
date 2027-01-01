@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "毕设/论文1.md",
+                "file": "毕设/26论文/1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "论文1"
+              "title": "1"
             }
           }
         ]
@@ -206,9 +206,11 @@
   },
   "active": "dffc75efa5242f1b",
   "lastOpenFiles": [
+    "毕设/论文1.md",
+    "毕设/26论文/1.md",
+    "毕设/26论文",
     "图片/Pasted image 20261230224148.png",
     "毕设/论文2.md",
-    "毕设/论文1.md",
     "图片/Pasted image 20261230224004.png",
     "复试/复试.md",
     "毕设",
@@ -245,13 +247,11 @@
     "图片/Pasted image 20261213220101.png",
     "图片/Pasted image 20261212222932.png",
     "图片/Pasted image 20261212220130.png",
-    "图片/Pasted image 20261212211422.png",
     "大三下/计算机体系结构/指令.pdf",
     "考研备考/22408/线性代数/线性代数（整理版）.html",
     "大四上/生物信息学",
     "考研备考/22408/微积分/数学模拟题分析/未命名",
     "图片/中央处理器.xmind",
-    "未命名 2",
     "未命名.canvas"
   ]
 }
